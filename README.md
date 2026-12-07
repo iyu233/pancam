@@ -5,7 +5,6 @@
 ESP32-S3 负责摄像头推流与 Wi-Fi，STM32F103 负责舵机 PWM，3.3 V → 5 V 电平缓冲，
 双层板约 44 × 57 mm。
 
-> 电路 CAD 课程项目
 > 本仓库由 *iyu233* 维护，负责 **PCB 设计、打样与板级调试**
 ![PCB 视图](docs/images/pcb-view-3.png)
 
