@@ -1,0 +1,21 @@
+# Arduino / 编译产物
+build/
+*.bin
+*.elf
+*.map
+
+# Keil
+Objects/
+Listings/
+*.obj
+*.lst
+*.m51
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+*.bak
+*_backup/
